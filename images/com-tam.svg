@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="西貢碎米烤排骨飯 Cơm Tấm Sài Gòn 美食插畫">
+  <defs>
+    <linearGradient id="bg-ct" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F5EE"/>
+      <stop offset="100%" stop-color="#E7E2D3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-ct)"/>
+  <circle cx="400" cy="315" r="200" fill="#FFFFFF" stroke="#D1CCC0" stroke-width="4"/>
+  <circle cx="400" cy="315" r="168" fill="#FAF8F3" stroke="#E8E4DA" stroke-width="2"/>
+  <circle cx="345" cy="340" r="78" fill="#F2EFE4" stroke="#DED9C8" stroke-width="2"/>
+  <path d="M375 235 C425 215, 515 245, 505 310 C495 360, 420 365, 385 320 C362 290, 355 250, 375 235 Z" fill="#8B421D" stroke="#5E290F" stroke-width="4"/>
+  <g stroke="#4E210C" stroke-width="3" opacity="0.55">
+    <line x1="395" y1="248" x2="480" y2="275"/>
+    <line x1="388" y1="278" x2="482" y2="306"/>
+    <line x1="395" y1="308" x2="470" y2="332"/>
+  </g>
+  <ellipse cx="445" cy="385" rx="46" ry="36" fill="#FFFFFF" stroke="#E2DED2" stroke-width="2"/>
+  <circle cx="448" cy="384" r="18" fill="#F59E0B"/>
+  <rect x="275" y="245" width="70" height="44" rx="8" fill="#EAB308" stroke="#B45309" stroke-width="3"/>
+  <circle cx="295" cy="382" r="24" fill="#DC2626"/>
+  <circle cx="330" cy="402" r="20" fill="#15803D"/>
+  <circle cx="625" cy="410" r="46" fill="#FFFFFF" stroke="#D1CCC0" stroke-width="3"/>
+  <circle cx="625" cy="410" r="34" fill="#D97706" opacity="0.85"/>
+  <circle cx="620" cy="406" r="5" fill="#DC2626"/>
+  <circle cx="634" cy="416" r="4" fill="#DC2626"/>
+  <text x="48" y="64" font-family="serif" font-size="28" font-weight="600" fill="#1F2923">西貢碎米烤排骨飯</text>
+  <text x="48" y="96" font-family="monospace" font-size="16" fill="#5A625B">CƠM TẤM SƯỜN BÌ CHẢ · 南越胡志明市</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="河內呂望炙魚鍋 Chả Cá Lã Vọng 美食插畫">
+  <defs>
+    <linearGradient id="bg-cc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F2F6F3"/>
+      <stop offset="100%" stop-color="#E0EAE2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-cc)"/>
+  <path d="M570 305 L695 290 L695 322 L570 318 Z" fill="#2D312E"/>
+  <circle cx="400" cy="310" r="185" fill="#252826" stroke="#111312" stroke-width="6"/>
+  <circle cx="400" cy="310" r="165" fill="#363A37"/>
+  <circle cx="400" cy="310" r="145" fill="#C97A16" opacity="0.28"/>
+  <g fill="#EAB308" stroke="#B45309" stroke-width="3">
+    <rect x="300" y="255" width="76" height="44" rx="10" transform="rotate(-10 338 277)"/>
+    <rect x="405" y="245" width="78" height="44" rx="10" transform="rotate(14 444 267)"/>
+    <rect x="352" y="328" width="84" height="46" rx="10" transform="rotate(-4 394 351)"/>
+  </g>
+  <g stroke="#15803D" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M290 315 Q350 285 430 320"/>
+    <path d="M330 355 Q405 310 495 342"/>
+    <path d="M365 240 Q425 275 495 248"/>
+    <path d="M310 278 L345 305 M445 280 L475 315"/>
+  </g>
+  <g fill="#D97706">
+    <circle cx="385" cy="295" r="5"/>
+    <circle cx="422" cy="308" r="5"/>
+    <circle cx="368" cy="348" r="4"/>
+    <circle cx="458" cy="292" r="5"/>
+  </g>
+  <text x="48" y="64" font-family="serif" font-size="28" font-weight="600" fill="#1F2923">河內呂望炙魚鍋</text>
+  <text x="48" y="96" font-family="monospace" font-size="16" fill="#5A625B">CHẢ CÁ LÃ VỌNG · 北越河內</text>
+</svg>

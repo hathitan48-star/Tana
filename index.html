@@ -3,27 +3,61 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>台灣夜市美食圖表 — 熱量、價格與推薦地點</title>
+    <title>越南美食資料庫 — 北中南越經典料理圖鑑</title>
     <meta
       name="description"
-      content="台灣夜市美食互動圖表與資料總覽：一覽各款經典小吃名稱、熱量（kcal）、參考價格（新台幣 NTD）與推薦夜市地點。"
+      content="使用純 HTML、CSS 與 JavaScript 建置的越南美食資料庫單頁式靜態網頁，收錄河粉、法國麵包、烤肉米線、生春捲等 12 道經典越南料理介紹、食材、熱量、價格與推薦地點。"
     />
-    <meta property="og:title" content="台灣夜市美食圖表" />
+    <meta property="og:title" content="越南美食資料庫 — 北中南越經典料理圖鑑" />
     <meta
       property="og:description"
-      content="查詢 16 道台灣經典夜市小吃的熱量、價格與推薦攤位。"
+      content="探索北越、中越與南越 12 道代表性美食的歷史風味、關鍵食材、熱量與價格比較。"
     />
     <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./css/styles.css" />
   </head>
-  <body class="bg-[#F6F7F8] text-[#111315] antialiased selection:bg-[#B91C1C]/15 selection:text-[#B91C1C]">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#/explore" class="brand-wordmark">越南美食圖鑑</a>
+
+        <nav class="main-nav" aria-label="主要導覽">
+          <a href="#/explore" class="nav-link" data-route="explore">美食總覽</a>
+          <a href="#/regions" class="nav-link" data-route="regions">地區風味</a>
+          <a href="#/chart" class="nav-link" data-route="chart">熱量價格圖表</a>
+          <a href="#/favorites" class="nav-link" data-route="favorites">
+            我的收藏（<span id="nav-fav-count" class="mono-num">0</span>）
+          </a>
+        </nav>
+
+        <div class="header-action">
+          <button type="button" id="btn-export-csv" class="btn-primary">
+            匯出 CSV
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="app-root" class="container main-content" aria-live="polite"></main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          越南美食資料庫 · 純 HTML + CSS + JavaScript 單頁式靜態應用（支援 GitHub Pages 分支直接部署）
+        </p>
+        <p class="mono-num">
+          資料收錄：北越 · 中越 · 南越共 12 道代表料理
+        </p>
+      </div>
+    </footer>
+
+    <script defer src="./js/data.js"></script>
+    <script defer src="./js/app.js"></script>
   </body>
 </html>

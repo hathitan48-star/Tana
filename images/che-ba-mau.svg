@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="越式三色冰甜湯 Chè Ba Màu 美食插畫">
+  <defs>
+    <linearGradient id="bg-cbm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F8F5"/>
+      <stop offset="100%" stop-color="#E3EBE3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-cbm)"/>
+  <path d="M310 155 L490 155 L462 475 L338 475 Z" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+  <path d="M342 395 L458 395 L452 465 L348 465 Z" fill="#7F1D1D"/>
+  <path d="M335 320 L465 320 L458 395 L342 395 Z" fill="#FACC15"/>
+  <path d="M328 248 L472 248 L465 320 L335 320 Z" fill="#15803D"/>
+  <path d="M322 182 L478 182 L472 248 L328 248 Z" fill="#F8FAFC"/>
+  <g fill="#E2E8F0" stroke="#CBD5E1" stroke-width="2">
+    <rect x="352" y="196" width="26" height="24" rx="4" transform="rotate(-12 365 208)"/>
+    <rect x="405" y="192" width="28" height="26" rx="4" transform="rotate(15 419 205)"/>
+  </g>
+  <line x1="455" y1="115" x2="412" y2="355" stroke="#14532D" stroke-width="10" stroke-linecap="round"/>
+  <text x="48" y="64" font-family="serif" font-size="28" font-weight="600" fill="#1F2923">越式三色冰甜湯</text>
+  <text x="48" y="96" font-family="monospace" font-size="16" fill="#5A625B">CHÈ BA MÀU · 南越街頭甜品</text>
+</svg>

@@ -1,6 +1,6 @@
 {
-  "name": "台灣夜市美食圖表",
-  "description": "台灣夜市美食互動圖表與熱量價格指南，收錄各地經典小吃名稱、熱量（kcal）、參考售價（NTD）及推薦夜市攤位地點。",
+  "name": "越南美食資料庫",
+  "description": "使用純 HTML、CSS 與 JavaScript 製作的越南美食資料庫單頁式靜態網頁，收錄北中南越經典料理介紹、食材、熱量、參考售價與推薦地點，並附本地端美食圖片。",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": []
 }

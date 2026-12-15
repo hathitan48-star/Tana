@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="順化牛肉米線 Bún Bò Huế 美食插畫">
+  <defs>
+    <linearGradient id="bg-bbh" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBF6F0"/>
+      <stop offset="100%" stop-color="#EFE4D6"/>
+    </linearGradient>
+    <radialGradient id="broth-bbh" cx="50%" cy="48%" r="45%">
+      <stop offset="0%" stop-color="#D9531E"/>
+      <stop offset="70%" stop-color="#B93815"/>
+      <stop offset="100%" stop-color="#8A240B"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-bbh)"/>
+  <circle cx="400" cy="310" r="196" fill="#2A2623"/>
+  <circle cx="400" cy="310" r="184" fill="#F5F0E8"/>
+  <circle cx="400" cy="310" r="168" fill="url(#broth-bbh)"/>
+  <g stroke="#FAF3E3" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.9">
+    <path d="M275 300 C320 250, 410 365, 515 280"/>
+    <path d="M265 335 C340 285, 420 390, 525 320"/>
+    <path d="M295 268 C365 315, 430 240, 495 305"/>
+  </g>
+  <ellipse cx="345" cy="278" rx="46" ry="28" fill="#6D3B26" stroke="#4A2415" stroke-width="3"/>
+  <ellipse cx="452" cy="340" rx="44" ry="26" fill="#7D452D" stroke="#4A2415" stroke-width="3"/>
+  <circle cx="395" cy="345" r="24" fill="#A85C3A" stroke="#7A3E23" stroke-width="3"/>
+  <circle cx="430" cy="260" r="22" fill="#3B1F21"/>
+  <g fill="#2F6B3B">
+    <ellipse cx="385" cy="252" rx="18" ry="8" transform="rotate(-24 385 252)"/>
+    <ellipse cx="412" cy="295" rx="16" ry="7" transform="rotate(18 412 295)"/>
+    <ellipse cx="350" cy="336" rx="15" ry="6" transform="rotate(-40 350 336)"/>
+  </g>
+  <circle cx="478" cy="288" r="7" fill="#E63946"/>
+  <circle cx="496" cy="302" r="5" fill="#E63946"/>
+  <line x1="470" y1="150" x2="635" y2="235" stroke="#5A3921" stroke-width="9" stroke-linecap="round"/>
+  <line x1="485" y1="132" x2="650" y2="215" stroke="#5A3921" stroke-width="9" stroke-linecap="round"/>
+  <text x="48" y="64" font-family="serif" font-size="28" font-weight="600" fill="#1F2923">順化牛肉米線</text>
+  <text x="48" y="96" font-family="monospace" font-size="16" fill="#5A625B">BÚN BÒ HUẾ · 中越順化</text>
+</svg>

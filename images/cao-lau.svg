@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="會安高樓麵 Cao Lầu Hội An 美食插畫">
+  <defs>
+    <linearGradient id="bg-cl" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F9F4E8"/>
+      <stop offset="100%" stop-color="#EDE1CA"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-cl)"/>
+  <circle cx="400" cy="315" r="192" fill="#1E3A5F"/>
+  <circle cx="400" cy="315" r="176" fill="#F4F1EA"/>
+  <circle cx="400" cy="315" r="160" fill="#E8DCC6"/>
+  <g stroke="#D4A359" stroke-width="11" fill="none" stroke-linecap="round">
+    <path d="M275 305 C330 245, 425 385, 515 290"/>
+    <path d="M268 345 C355 295, 430 410, 520 340"/>
+    <path d="M295 270 C375 320, 445 250, 505 320"/>
+  </g>
+  <g fill="#8C3B2B" stroke="#5C2217" stroke-width="2">
+    <rect x="330" y="232" width="54" height="24" rx="6" transform="rotate(-12 357 244)"/>
+    <rect x="392" y="242" width="54" height="24" rx="6" transform="rotate(8 419 254)"/>
+    <rect x="444" y="270" width="50" height="22" rx="6" transform="rotate(24 469 281)"/>
+  </g>
+  <g fill="#D97706" stroke="#92400E" stroke-width="2">
+    <rect x="295" y="340" width="38" height="38" rx="4" transform="rotate(14 314 359)"/>
+    <rect x="342" y="362" width="36" height="36" rx="4" transform="rotate(-8 360 380)"/>
+  </g>
+  <g fill="#15803D">
+    <ellipse cx="430" cy="365" rx="28" ry="12" transform="rotate(-18 430 365)"/>
+    <ellipse cx="468" cy="348" rx="24" ry="10" transform="rotate(25 468 348)"/>
+    <ellipse cx="395" cy="382" rx="22" ry="9" transform="rotate(10 395 382)"/>
+  </g>
+  <text x="48" y="64" font-family="serif" font-size="28" font-weight="600" fill="#1F2923">會安高樓麵</text>
+  <text x="48" y="96" font-family="monospace" font-size="16" fill="#5A625B">CAO LẦU HỘI AN · 中越會安古鎮</text>
+</svg>

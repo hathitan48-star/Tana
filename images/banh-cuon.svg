@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="越式蒸粉捲 Bánh Cuốn 美食插畫">
+  <defs>
+    <linearGradient id="bg-bc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F7F8F6"/>
+      <stop offset="100%" stop-color="#E6E9E4"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg-bc)"/>
+  <ellipse cx="380" cy="325" rx="225" ry="155" fill="#FFFFFF" stroke="#D1D5D0" stroke-width="4"/>
+  <ellipse cx="380" cy="325" rx="190" ry="125" fill="#F9FAF8" stroke="#E5E8E3" stroke-width="2"/>
+  <g fill="#FAF9F5" stroke="#D8DBD4" stroke-width="3">
+    <rect x="245" y="255" width="185" height="44" rx="22" transform="rotate(-6 337 277)"/>
+    <rect x="265" y="302" width="195" height="44" rx="22" transform="rotate(3 362 324)"/>
+    <rect x="255" y="350" width="188" height="44" rx="22" transform="rotate(-2 349 372)"/>
+  </g>
+  <g fill="#92400E" opacity="0.85">
+    <ellipse cx="345" cy="272" rx="12" ry="5"/>
+    <ellipse cx="388" cy="268" rx="9" ry="4"/>
+    <ellipse cx="362" cy="320" rx="11" ry="5"/>
+    <ellipse cx="330" cy="368" rx="10" ry="4"/>
+  </g>
+  <ellipse cx="495" cy="335" rx="46" ry="30" fill="#FDE6D2" stroke="#D9B99B" stroke-width="3"/>
+  <circle cx="645" cy="405" r="46" fill="#FFFFFF" stroke="#D1D5D0" stroke-width="3"/>
+  <circle cx="645" cy="405" r="34" fill="#D97706" opacity="0.8"/>
+  <text x="48" y="64" font-family="serif" font-size="28" font-weight="600" fill="#1F2923">河內蒸粉捲</text>
+  <text x="48" y="96" font-family="monospace" font-size="16" fill="#5A625B">BÁNH CUỐN · 北越傳統早餐</text>
+</svg>
