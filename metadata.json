@@ -1,0 +1,6 @@
+{
+  "name": "台灣夜市美食圖表",
+  "description": "台灣夜市美食互動圖表與熱量價格指南，收錄各地經典小吃名稱、熱量（kcal）、參考售價（NTD）及推薦夜市攤位地點。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
